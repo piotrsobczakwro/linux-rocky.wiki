@@ -12,7 +12,7 @@ sudo yum group list
 #### Install GNOME Desktop(GUI)
 
 ```
-sudop yum groupinstall "Server with GUI"
+sudo yum groupinstall "Server with GUI"
 ```
 
 #### Enable GUI
