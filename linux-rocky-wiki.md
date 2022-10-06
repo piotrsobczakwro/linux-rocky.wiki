@@ -47,3 +47,7 @@ Build the kernel modules using
 ```bash
 sudo /sbin/vboxconfig
 ```
+
+```
+sudo VBoxManage extpack install Oracle_VM_VirtualBox_Extension_Pack-*.vbox-extpack
+```
