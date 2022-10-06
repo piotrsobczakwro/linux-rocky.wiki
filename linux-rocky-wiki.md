@@ -38,3 +38,12 @@ sudo dnf search virtualbox
 sudo dnf install VirtualBox-6.1.x86_64 -y
 ```
 
+#### Adding extension pack
+```
+wget https://download.virtualbox.org/virtualbox/6.1.36/Oracle_VM_VirtualBox_Extension_Pack-6.1.36a-152435.vbox-extpack
+```
+
+Build the kernel modules using
+```bash
+sudo /sbin/vboxconfig
+```
