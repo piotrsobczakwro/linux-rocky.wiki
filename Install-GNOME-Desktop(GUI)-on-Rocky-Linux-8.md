@@ -21,7 +21,7 @@ sudo yum groupinstall "Server with GUI"
 sudo systemctl set-default graphical
 ```
 
-### Reboot System
+#### Reboot System
 
 ```
 sudo reboot
